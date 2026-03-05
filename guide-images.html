@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemple d'ajout d'images - Basketball Passion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏀 Exemple d'Ajout d'Images</h1>
+        <p>Copiez-collez ces exemples dans vos pages</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Retour à l'accueil</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>📌 Exemple 1 : Image Simple</h2>
+            <p>À copier dans n'importe quelle page pour ajouter une image :</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+&lt;div class="image-container"&gt;
+    &lt;img src="images/basketball-hero.jpg" alt="Basketball en action"&gt;
+&lt;/div&gt;</pre>
+            </div>
+            
+            <!-- Exemple visuel (si vous avez l'image) -->
+            <!-- Décommentez les lignes ci-dessous une fois que vous avez ajouté l'image -->
+            <!--
+            <p><strong>Résultat visuel :</strong></p>
+            <div class="image-container">
+                <img src="images/basketball-hero.jpg" alt="Basketball en action">
+            </div>
+            -->
+        </section>
+
+        <section>
+            <h2>📌 Exemple 2 : Image avec Légende</h2>
+            <p>Pour ajouter une description sous l'image :</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+&lt;div class="image-container"&gt;
+    &lt;img src="images/basketball-court.jpg" alt="Terrain de basketball"&gt;
+    &lt;p style="text-align: center; font-style: italic; margin-top: 0.5rem;"&gt;
+        Terrain de basketball réglementaire avec marquages
+    &lt;/p&gt;
+&lt;/div&gt;</pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>📌 Exemple 3 : Deux Images Côte à Côte</h2>
+            <p>Pour afficher deux images en grille :</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+&lt;div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 2rem 0;"&gt;
+    &lt;div class="image-container"&gt;
+        &lt;img src="images/lebron-james.jpg" alt="LeBron James"&gt;
+    &lt;/div&gt;
+    &lt;div class="image-container"&gt;
+        &lt;img src="images/stephen-curry.jpg" alt="Stephen Curry"&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>📌 Exemple 4 : Image dans une Carte de Célébrité</h2>
+            <p>Pour ajouter une photo dans celebrities.html :</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+&lt;div class="celebrity-card"&gt;
+    &lt;div class="image-container"&gt;
+        &lt;img src="images/michael-jordan.jpg" alt="Michael Jordan"&gt;
+    &lt;/div&gt;
+    &lt;h3&gt;⭐ Michael Jordan&lt;/h3&gt;
+    &lt;p&gt;&lt;strong&gt;Surnom :&lt;/strong&gt; "Air Jordan"&lt;/p&gt;
+    &lt;!-- ... reste du contenu ... --&gt;
+&lt;/div&gt;</pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>📌 Exemple 5 : Logo NBA</h2>
+            <p>Pour ajouter le logo NBA dans competitions.html :</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+&lt;div class="image-container" style="max-width: 300px; margin: 2rem auto;"&gt;
+    &lt;img src="images/nba-logo.jpg" alt="Logo NBA"&gt;
+&lt;/div&gt;</pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>🎯 Positions Recommandées pour Chaque Page</h2>
+            
+            <h3>INDEX.HTML</h3>
+            <p><strong>Position :</strong> Après la section "Pourquoi le Basketball ?" (ligne 41 environ)</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+        &lt;section&gt;
+            &lt;h2&gt;Le Basketball en Images&lt;/h2&gt;
+            &lt;div class="image-container"&gt;
+                &lt;img src="images/basketball-hero.jpg" alt="Action spectaculaire"&gt;
+            &lt;/div&gt;
+        &lt;/section&gt;</pre>
+            </div>
+
+            <h3>SPORT.HTML</h3>
+            <p><strong>Position :</strong> Après la section "Histoire du Basketball" (ligne 50 environ)</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+            &lt;div class="image-container"&gt;
+                &lt;img src="images/basketball-court.jpg" alt="Terrain de basketball"&gt;
+            &lt;/div&gt;</pre>
+            </div>
+
+            <h3>CELEBRITIES.HTML</h3>
+            <p><strong>Position :</strong> Dans chaque carte de joueur (au début de la div .celebrity-card)</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+                &lt;div class="celebrity-card"&gt;
+                    &lt;div class="image-container" style="margin-bottom: 1rem;"&gt;
+                        &lt;img src="images/michael-jordan.jpg" alt="Michael Jordan"&gt;
+                    &lt;/div&gt;
+                    &lt;h3&gt;⭐ Michael Jordan&lt;/h3&gt;
+                    &lt;!-- ... reste du contenu ... --&gt;
+                &lt;/div&gt;</pre>
+            </div>
+
+            <h3>COMPETITIONS.HTML</h3>
+            <p><strong>Position :</strong> Après le titre "NBA" (ligne 25 environ)</p>
+            <div class="highlight-box">
+                <pre style="background: #2c3e50; color: white; padding: 1rem; border-radius: 5px; overflow-x: auto;">
+            &lt;div class="image-container" style="max-width: 400px; margin: 2rem auto;"&gt;
+                &lt;img src="images/nba-logo.jpg" alt="Logo NBA"&gt;
+            &lt;/div&gt;</pre>
+            </div>
+        </section>
+
+        <section>
+            <h2>⚠️ Points Importants</h2>
+            <ul>
+                <li><strong>Chemin relatif :</strong> Utilisez toujours "images/nom-fichier.jpg" (pas de C:\Users\...)</li>
+                <li><strong>Attribut alt :</strong> Toujours inclure une description pour l'accessibilité</li>
+                <li><strong>Format :</strong> Préférez .jpg pour les photos, .png pour les logos</li>
+                <li><strong>Taille :</strong> Limitez à 500 KB par image maximum</li>
+                <li><strong>Noms :</strong> Pas d'espaces, pas d'accents, tout en minuscules</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>🚀 Testez Vos Images</h2>
+            <div class="highlight-box">
+                <h3>Checklist Rapide</h3>
+                <ol>
+                    <li>Les images sont dans le dossier "images/" ✅</li>
+                    <li>Les noms de fichiers correspondent au code HTML ✅</li>
+                    <li>Ouvrez index.html dans le navigateur ✅</li>
+                    <li>Vérifiez que les images s'affichent ✅</li>
+                    <li>Si une image ne s'affiche pas, vérifiez le nom du fichier ✅</li>
+                </ol>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Basketball Passion - Guide d'ajout d'images</p>
+    </footer>
+</body>
+</html>
